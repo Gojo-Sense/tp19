@@ -1,0 +1,8 @@
+/Users/mohamedfatihe/Desktop/tp19/service-voiture/src/main/java/com/example/servicevoiture/ServiceVoitureApplication.java
+/Users/mohamedfatihe/Desktop/tp19/service-voiture/src/main/java/com/example/servicevoiture/entities/Voiture.java
+/Users/mohamedfatihe/Desktop/tp19/service-voiture/src/main/java/com/example/servicevoiture/repositories/VoitureRepository.java
+/Users/mohamedfatihe/Desktop/tp19/service-voiture/src/main/java/com/example/servicevoiture/config/DataInitializer.java
+/Users/mohamedfatihe/Desktop/tp19/service-voiture/src/main/java/com/example/servicevoiture/controllers/VoitureController.java
+/Users/mohamedfatihe/Desktop/tp19/service-voiture/src/main/java/com/example/servicevoiture/services/ClientService.java
+/Users/mohamedfatihe/Desktop/tp19/service-voiture/src/main/java/com/example/servicevoiture/services/VoitureService.java
+/Users/mohamedfatihe/Desktop/tp19/service-voiture/src/main/java/com/example/servicevoiture/entities/Client.java

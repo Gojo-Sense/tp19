@@ -1,0 +1,5 @@
+com/example/client/config/DataInitializer.class
+com/example/client/ClientApplication.class
+com/example/client/repositories/ClientRepository.class
+com/example/client/controllers/ClientController.class
+com/example/client/entities/Client.class
